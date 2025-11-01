@@ -1,0 +1,8 @@
+opencv-python
+mediapipe
+pyttsx3
+pywin32
+gTTS
+pygame
+customtkinter
+pillow
