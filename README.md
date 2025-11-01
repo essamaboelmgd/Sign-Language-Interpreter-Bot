@@ -47,7 +47,6 @@ pillow
 | Hello | 👋 | Raise your hand with all fingers extended |
 | Good | 👍 | Thumbs up |
 | Bad | 👎 | Thumbs down |
-| Victory | ✌️ | Index and middle fingers extended (peace sign) |
 | OK | 👌 | Thumb and index finger touching to form a circle |
 | Love | ❤️ | Heart shape with fingers |
 
@@ -83,7 +82,7 @@ The command-line version provides a simple, lightweight interface that runs dire
 
 To run the command-line version:
 ```bash
-python main.py
+python Programing/main.py
 ```
 
 ### 2. GUI Version (`main-gui.py`)
@@ -101,14 +100,14 @@ The GUI version offers a modern, user-friendly interface built with customtkinte
 
 To run the GUI version:
 ```bash
-python main-gui.py
+python Programing/main-gui.py
 ```
 
 ## ⚙️ Installation & Setup
 
 ### 1️⃣ Clone the repository
 ```bash
-git clone https://github.com/your-username/sign-language-interpreter-bot.git
+git clone https://github.com/essamaboelmgd/sign-language-interpreter-bot.git
 cd sign-language-interpreter-bot
 ```
 
@@ -122,25 +121,25 @@ Choose either version based on your preference:
 
 For command-line version:
 ```bash
-python main.py
+python Programing/main.py
 ```
 
 For GUI version:
 ```bash
-python main-gui.py
+python Programing/main-gui.py
 ```
 
 ## 📲 Usage
 
 ### Command-Line Version
-1. Run `python main.py` in your terminal
+1. Run `python Programing/main.py` in your terminal
 2. Position your hand in front of the webcam
 3. Make any of the supported gestures
 4. The system will display the detected gesture on screen and speak it aloud
 5. Press ESC to exit
 
 ### GUI Version
-1. Run `python main-gui.py` to launch the application
+1. Run `python Programing/main-gui.py` to launch the application
 2. Click the "Start Camera" button to begin gesture detection
 3. Position your hand in front of the webcam
 4. Make any of the supported gestures
@@ -156,17 +155,13 @@ python main-gui.py
 4. When a gesture is detected with sufficient stability, it is converted to speech using Google TTS
 5. The translated text is displayed visually and spoken aloud using Pygame audio playback
 
-## 🤝 Contributing
-
-Contributions are welcome! Feel free to submit issues or pull requests to improve the Sign Language Interpreter Bot.
-
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
 ## 👥 Authors
 
-- RRH Team
+- RRH Team :
+-   Essam Abo Elmgd
+-   Mohamed AbdAllah Abd Elhamed
+-   Omar AbdElkarem Barakat
+-   Ahmed Ali Mahmoud
 
 ## 🙏 Acknowledgments
 
